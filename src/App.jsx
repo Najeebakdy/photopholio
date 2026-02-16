@@ -1,6 +1,4 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+
 import './App.css'
 import Bootstrap from './assets/component/Bootstrap'
 import Project from './assets/component/Project'
@@ -18,7 +16,7 @@ import Galleryfst from './assets/component/Galleryfst'
 import Aboutcarousel from './assets/component/Aboutcarousel'
 
 function App() {
-  // const [count, setCount] = useState(0)
+
 
   return (
     <>
@@ -33,18 +31,8 @@ function App() {
         <Route path='/Service' element={<><Service/> <Aboutcarousel/></>}></Route>
         <Route path='/Contact' element={<><Contact/></>}></Route>
       </Routes>
-       {/* <Fstpg/> */}
-    
-      {/* <Gallery/>  */}
       
       <Footerr/>
-      {/* <Gallerysingle/>  */}
-     
-      {/* <Galleryfst/>
-      <About/>
-      <Service/>
-      <Contact/> */}
-      
     
       
     
