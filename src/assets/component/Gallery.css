@@ -1,0 +1,21 @@
+.image_div{
+
+  background-color: black;
+overflow: hidden !important;
+
+}
+.myrow{
+    overflow: hidden !important;
+}
+.mycard{
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+
+    transition: ease-in-out .5s;
+}
+.mycard:hover{
+    
+    transform: scale(1.05);
+    
+}
